@@ -29,8 +29,8 @@ Jogador de Tibia, lolzin(ARAM) e Nintendo Switch com muito prazer!🎮
 ## 🚀 Sobre mim
 - 🎓 Formado em Engenharia da Computação na graduação, e MBA em Engenharia de Software;
 - 💻 Desenvolvedor Front-End;
-- 🌱 Apaixonado por aprender novas tecnologias e doido pra participar de projetos em áreas diferentes;
-- 📚 Atualmente focando meus estudos em gerenciamento de estados e rotas, e em testes.
+- 🌱 Doido pra participar de projetos em áreas diferentes;
+- 📚 Atualmente focando meus estudos em gerenciamento de estados, rotas e IA.
 
 
 <div style="margin-top: 80px">
