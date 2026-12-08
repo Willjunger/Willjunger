@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 # William Junger
 
-Tenho 33 anos, moro em São João de Meriti/RJ, sou vascaíno ⚽️, apaixonado por natação 🏊‍♂️ e música brasileira 🎶, além de fazer aula de dança 💃 e adorar um forrózinho 🎵.
+Tenho 33 anos, moro no Rio de Janeiro, sou vascaíno ⚽️, apaixonado por natação 🏊‍♂️ e música brasileira 🎶, além de fazer aula de dança 💃 e adorar um forrózinho 🎵.
 
 Jogador de Tibia, lolzin(ARAM) e Nintendo Switch com muito prazer!🎮
 
